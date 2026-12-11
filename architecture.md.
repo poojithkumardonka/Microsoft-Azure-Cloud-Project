@@ -1,0 +1,43 @@
+
+# Microsoft Azure Cloud Architecture
+
+## Project Overview
+This project demonstrates Microsoft Azure cloud computing concepts.
+
+## Azure Services
+- Azure Virtual Machines
+- Azure Blob Storage
+- Azure App Service
+- Azure Resource Groups
+
+## Architecture Components
+
+### Azure Virtual Machine
+Provides computing resources to run applications.
+
+### Azure Blob Storage
+Stores files and unstructured data in the cloud.
+
+### Azure App Service
+Supports hosting web applications.
+
+### Resource Groups
+Organize and manage related Azure resources.
+
+## Workflow
+1. User accesses the web application.
+2. Application runs on an Azure hosting service.
+3. Files can be stored using Azure Blob Storage.
+4. Azure resources are managed through the Azure Portal.
+
+## Security
+- Use appropriate access permissions.
+- Protect account credentials.
+- Follow Azure security recommendations.
+
+## Deployment Status
+Project documentation prepared.
+Actual Azure deployment is pending.
+
+## Author
+Poojith Kumar
