@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft Azure Cloud Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef6ff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #0002;
+        }
+        h1 { color: #0078d4; }
+        button {
+            background: #0078d4;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Microsoft Azure Cloud Project</h1>
+        <h2>Welcome to My Cloud Application</h2>
+        <p>This project demonstrates Microsoft Azure
+        cloud computing and storage concepts.</p>
+        <button onclick="showMessage()">Explore Project</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "Welcome to my Microsoft Azure project!";
+        }
+    </script>
+</body>
+</html>
